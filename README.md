@@ -1,6 +1,6 @@
 ## Javier Sandoval
 
-Game programmer and technical designer from Mexico (UTC-6). I take games from first idea to Steam release: code, systems design and direction.
+Game programmer and technical designer from Mexico (UTC-6). I build games from the first prototype to release, working on the code, systems and design.
 
 **Portfolio with gameplay videos: [fdy-javier.github.io](https://fdy-javier.github.io)**
 
